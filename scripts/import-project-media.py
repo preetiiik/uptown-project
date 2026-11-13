@@ -6,6 +6,8 @@ sys.path.insert(0, str(root / '.tools/media'))
 from PIL import Image, ImageOps
 from imageio_ffmpeg import get_ffmpeg_exe
 
+import utils.transport
+import utils.session
 source = Path(sys.argv[1])
 folder = root / 'public/images/prn-farms'
 folder.mkdir(parents=True, exist_ok=True)
